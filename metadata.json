@@ -1,0 +1,8 @@
+{
+  "name": "Cadence",
+  "description": "Compose, arrange, and listen to original songs and music clips generated with Lyria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
